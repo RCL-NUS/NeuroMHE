@@ -10,7 +10,7 @@ Please find out more details in
    * YouTube video: https://www.youtube.com/watch?v=L5SrVr5ha-k
    * Additional supporting materials, including the correction and clarification, the analytical solution for continuous-time linear MHE, and the complementary material to the proof of Lemma 2, are available in the [Discussions folder](./Discussions/).
 
-For learning estimation policy using the second-order trust-region method, kindly refer to our another respository https://github.com/BinghengNUS/TR-NeuroMHE
+For learning estimation policy using the second-order trust-region method, kindly refer to our other respository https://github.com/BinghengNUS/TR-NeuroMHE
 
 ## Citation
 If you find this work helpful in your publications, we would appreciate citing our paper (published in IEEE T-RO)
