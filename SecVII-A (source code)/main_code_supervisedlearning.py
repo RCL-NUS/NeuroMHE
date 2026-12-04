@@ -301,7 +301,7 @@ def Train(epsilon0, gmin0):
                     params = sum([np.prod(p.size()) for p in model_parameters])
                     print('Trained=', n_ep, 'sample=', it, 'number of nn paras=', params, 'percentage=',params/25e3,'norm_dldw=', new_norm)
                     print('Trained=', n_ep, 'sample=', it, 'loss=', loss_track, 'mean_loss0=', mean_loss0,'epsilon=', epsilon, 'gmin=', gmin, 'dldw[12]=',dldw[0,12],'dldw[18]=',dldw[0,18] )
-                    loss_nn_p = model_QR.myloss(model_QR(measurement), dldp)
+                    loss_nn_p = model_QR.myloss(model_QR(measurement), dldp) # The second forward pass "model_QR(measurement)" may slightly update spectral normalization. In our tests, its effect on training performance was very limited.
                     optimizer_p = torch.optim.Adam(model_QR.parameters(), lr=lr_nn) # it would be better to move this line outside the while-loop to robustify and speed up training. Once it is moved outside the while-loop, do not forget to set M (on line 255) to zero.
                     model_QR.zero_grad()
                     loss_nn_p.backward() 
